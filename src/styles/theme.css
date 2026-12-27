@@ -1,0 +1,14 @@
+/* Values are "red green blue", so Tailwind opacity classes also work */
+:root {
+  --color-primary: 6 95 70;
+  --color-primary-dark: 2 44 34;
+  --color-secondary: 120 113 108;
+  --color-accent: 217 164 65;
+  --color-background: 250 250 249;
+  --color-surface: 255 255 255;
+  --color-text: 28 25 23;
+  --color-text-muted: 87 83 78;
+  --color-border: 214 211 209;
+  --color-success: 4 120 87;
+  --color-error: 185 28 28;
+}
