@@ -2,13 +2,13 @@ import { useEffect, useState } from "react";
 import { Routes, Route, Navigate } from "react-router-dom";
 import { supabase } from "./lib/supabase.js";
 import OwnerLayout from "./layouts/OwnerLayout.jsx";
-import MainPage from "./pages/MainPage.jsx";
-import OwnerLoginPage from "./pages/OwnerLoginPage.jsx";
-import OwnerDashboard from "./pages/OwnerDashboard.jsx";
-import OwnerSettingsPage from "./pages/OwnerSettingsPage.jsx";
-import OwnerLoomsPage from "./pages/OwnerLoomsPage.jsx";
-import OwnerWorkersPage from "./pages/OwnerWorkersPage.jsx";
-import OwnerProductionPage from "./pages/OwnerProductionPage.jsx";
+import MainPage from "./Pages/MainPage.jsx";
+import OwnerLoginPage from "./Pages/OwnerLoginPage.jsx";
+import OwnerDashboard from "./Pages/OwnerDashboard.jsx";
+import OwnerSettingsPage from "./Pages/OwnerSettingsPage.jsx";
+import OwnerLoomsPage from "./Pages/OwnerLoomsPage.jsx";
+import OwnerWorkersPage from "./Pages/OwnerWorkersPage.jsx";
+import OwnerProductionPage from "./Pages/OwnerProductionPage.jsx";
 
 export default function App() {
   // undefined = still checking, null = logged out
