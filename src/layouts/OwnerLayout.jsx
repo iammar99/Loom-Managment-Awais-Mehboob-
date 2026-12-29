@@ -12,9 +12,14 @@ const navItems = [
     icon: "M4 19V5M4 19h16M8 16v-5M12 16V8M16 16v-3",
   },
   {
+    to: "/owner-weekly",
+    label: "Weekly Calculations",
+    icon: "M5 3h14v18H5zM8 7h8M8 12h2M14 12h2M8 16h2M14 16h2",
+  },
+  {
     to: "/owner-looms",
     label: "Loom Management",
-    icon: "M3 3h18v18H3zM3 9h18M3 15h18M9 3v18M15 3v18",
+    icon: "M3 4h18M3 20h18M6 4v16M10 4v16M14 4v16M18 4v16M3 12h18",
   },
   {
     to: "/owner-workers",
@@ -29,7 +34,7 @@ const navItems = [
 ];
 
 const itemClass =
-  "flex h-14 w-full items-center gap-4 overflow-hidden whitespace-nowrap rounded-xl px-4 text-lg font-semibold text-white transition focus:outline-none focus-visible:ring-4 focus-visible:ring-accent";
+  "flex h-14 w-full shrink-0 items-center gap-4 overflow-hidden whitespace-nowrap rounded-xl px-4 text-lg font-semibold text-white transition focus:outline-none focus-visible:ring-4 focus-visible:ring-accent";
 
 function Icon({ path }) {
   return (
@@ -105,7 +110,7 @@ export default function OwnerLayout() {
           aria-label="Loom Management home"
           className="mb-8 mt-16 flex h-12 shrink-0 items-center gap-3 overflow-hidden whitespace-nowrap rounded-xl focus:outline-none focus-visible:ring-4 focus-visible:ring-accent md:mt-0"
         >
-          <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-accent text-primary-dark md:h-10 md:w-10 md:ml-2">
+          <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-accent text-primary-dark md:ml-2 md:h-10 md:w-10">
             L
           </span>
           <span className={`text-xl font-bold text-white ${labelClass}`}>
@@ -113,11 +118,7 @@ export default function OwnerLayout() {
           </span>
         </NavLink>
 
-        <nav
-          aria-label="Owner menu"
-          className="flex min-h-0 flex-1 flex-col pt-4"
-        >
-          {/* Navigation items at the top */}
+        <nav aria-label="Owner menu" className="flex flex-1 flex-col">
           <div className="space-y-3">
             {navItems.map((item) => (
               <NavLink
@@ -125,11 +126,7 @@ export default function OwnerLayout() {
                 to={item.to}
                 onClick={() => setMobileOpen(false)}
                 className={({ isActive }) =>
-                  `${itemClass} ${
-                    isActive
-                      ? "bg-primary ring-2 ring-inset ring-accent"
-                      : "hover:bg-primary"
-                  }`
+                  `${itemClass} ${isActive ? "bg-primary ring-2 ring-inset ring-accent" : "hover:bg-primary"}`
                 }
               >
                 <Icon path={item.icon} />
@@ -138,10 +135,8 @@ export default function OwnerLayout() {
             ))}
           </div>
 
-          {/* Logout stays at the bottom */}
-          <div className="mt-auto space-y-3">
+          <div className="mt-auto space-y-3 pt-4">
             <div className="border-t border-primary" />
-
             <button
               type="button"
               onClick={handleLogout}
@@ -151,7 +146,6 @@ export default function OwnerLayout() {
               <Icon path="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
               <span className={labelClass}>{loading ? "Wait…" : "Logout"}</span>
             </button>
-
             {error && (
               <p
                 role="alert"

@@ -9,6 +9,7 @@ import OwnerSettingsPage from "./Pages/OwnerSettingsPage.jsx";
 import OwnerLoomsPage from "./Pages/OwnerLoomsPage.jsx";
 import OwnerWorkersPage from "./Pages/OwnerWorkersPage.jsx";
 import OwnerProductionPage from "./Pages/OwnerProductionPage.jsx";
+import OwnerWeeklyPage from "./Pages/OwnerWeeklyPage.jsx";
 
 export default function App() {
   // undefined = still checking, null = logged out
@@ -59,6 +60,7 @@ export default function App() {
         <Route path="/owner-looms" element={<OwnerLoomsPage />} />
         <Route path="/owner-workers" element={<OwnerWorkersPage />} />
         <Route path="/owner-production" element={<OwnerProductionPage />} />
+        <Route path="/owner-weekly" element={<OwnerWeeklyPage />} />
       </Route>
     </Routes>
   );

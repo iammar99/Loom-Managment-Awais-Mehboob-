@@ -173,7 +173,7 @@ export default function MainPage() {
         {loom && (
           <div className="mb-6 flex items-center justify-between gap-3">
             <h2 className="text-3xl font-bold text-blue-900">لوم نمبر {loom.number}</h2>
-            <button type="button" onClick={goBack} disabled={saving} className="rounded-xl bg-slate-200 px-6 py-3 text-xl font-bold">
+            <button type="button" onClick={goBack} disabled={saving} className="rounded-xl bg-slate-300 px-6 py-3 text-xl font-bold">
               واپس
             </button>
           </div>
